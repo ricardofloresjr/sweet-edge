@@ -105,7 +105,7 @@ def run():
         assert page.locator('button[type="submit"]').text_content() == 'Envoyer le message'
         switch(page, 'de')
         assert page.locator('button[type="submit"]').text_content() == 'Nachricht senden'
-        assert page.locator('.form-error a').get_attribute('href') == 'mailto:info@sweet-edge.ch'
+        assert page.locator('.form-error a').get_attribute('href') == 'mailto:sweet-edge@epfl.ch'
         page.unroute('https://formspree.io/**')
         print('PASS: contact placeholders, required markers, typed input, translated form errors')
 

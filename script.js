@@ -419,7 +419,7 @@ function initNewsletterForm() {
       if (successMsg) successMsg.hidden = false;
     } catch {
       if (submitBtn) { submitBtn.disabled = false; setLocalizedText(submitBtn, 'Subscribe'); }
-      alert(window.sweetEdgeI18n?.t('Something went wrong. Please try again or email us at info@sweet-edge.ch') || 'Something went wrong. Please try again or email us at info@sweet-edge.ch');
+      alert(window.sweetEdgeI18n?.t('Something went wrong. Please try again or email us at sweet-edge@epfl.ch') || 'Something went wrong. Please try again or email us at sweet-edge@epfl.ch');
     }
   });
 }
