@@ -1138,7 +1138,8 @@ button:hover {
   box-shadow: 0 10px 28px rgba(0, 0, 0, 0.09);
 }
 
-a.card {
+a.card,
+div.team-card {
   display: block;
   text-decoration: none;
   color: inherit;
