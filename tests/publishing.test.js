@@ -52,7 +52,7 @@ test('CMS uses the correct repository, locale schema and preview branch without 
   const c = cmsConfig({ BRANCH: 'feat/news-publishing', URL: 'https://example.netlify.app' });
   assert.equal(c.backend.repo, 'ricardofloresjr/sweet-edge');
   assert.equal(c.backend.branch, 'feat/news-publishing');
-  assert.equal(c.site_domain, 'example.netlify.app');
+  assert.equal(c.backend.site_domain, 'example.netlify.app');
   assert.equal(c.publish_mode, 'editorial_workflow');
   assert.equal(c.i18n.structure, 'single_file');
   assert.deepEqual(c.i18n.locales, ['en', 'de', 'fr']);

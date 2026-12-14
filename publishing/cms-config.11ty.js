@@ -39,7 +39,8 @@ export function cmsConfig(env = process.env) {
     }]
   };
   const domain = env.CMS_SITE_DOMAIN || (env.URL ? new URL(env.URL).hostname : '');
-  if (domain) config.site_domain = domain;
+  // Decap reads the Netlify OAuth site id from backend.site_domain only.
+  if (domain) config.backend.site_domain = domain;
   return config;
 }
 export default class {
